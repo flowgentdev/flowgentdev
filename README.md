@@ -1,16 +1,14 @@
-## Hi there 👋
+## Flowgent — software that runs small businesses
+Penang, Malaysia 🇲🇾 · [flowgent.dev](https://flowgent.dev)
 
-<!--
-**flowgentdev/flowgentdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We build and maintain subscription systems for small F&B and service businesses.
 
-Here are some ideas to get you started:
+**What we build**
+- POS, QR ordering & membership for cafés and F&B stalls (**Jeda**, running live at our own coffee stall, 20.coffee)
+- Booking & class management for coaches, gyms and academies
+- Custom iOS / Android apps and web systems, with ongoing maintenance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**How we build**
+Offline-first · Logged & monitored · Tested before it ships
+
+📬 hello@flowgent.dev
